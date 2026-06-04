@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 专注沙盒",
+  "description": "一款精致、高效的桌面端专注与番茄钟任务管理应用",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
